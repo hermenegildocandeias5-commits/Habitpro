@@ -8,7 +8,7 @@
 ## 1. Criar o projecto Supabase
 1. Em supabase.com → *New project*. Escolhe uma região próxima (ex.: `eu-west` ou a mais próxima de Angola disponível).
 2. Aplicar as migrações — **uma** das opções:
-   - SQL Editor: executar por ordem o conteúdo de `supabase/migrations/*.sql`;
+   - SQL Editor: colar e executar **uma vez** o ficheiro `supabase/setup.sql` (todas as migrações por ordem; gerado a partir de `supabase/migrations/` — regenerar se as migrações mudarem);
    - ou CLI: `npx supabase link --project-ref <ref>` e `npx supabase db push`.
 3. *Authentication → Sign In / Providers → Email*: activar **Confirm email**. Palavra-passe mínima: 10.
 4. *Authentication → URL Configuration*: `Site URL` = `https://<o-teu-domínio>`; acrescentar `https://<o-teu-domínio>/auth/confirmar` (e `http://localhost:3000/auth/confirmar` para desenvolvimento) em *Redirect URLs*.
